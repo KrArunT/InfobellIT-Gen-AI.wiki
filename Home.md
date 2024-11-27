@@ -41,7 +41,8 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 * Audio Fine-Tuning (STT/TTS)
 
 ## LLM Applications and Use-cases
-* Convogene.ai
+* Convogene.ai (https://convogene.ai/)
+* https://infobellit.com/
 A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped data)
 
 ## Publications
