@@ -44,8 +44,6 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 * Convogene.ai
 A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped data)
 
-## AI Based Automation
-
 ## Publications
 * Blue Book Series on LLama2 Deployment and Benchmarking on 
 1. OpenShift
@@ -59,3 +57,4 @@ A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped dat
 
 ## Challenges & Roadmap
 * Faster models with longer context.
+* AI Based Automation of Enterprise complex workflows. 
