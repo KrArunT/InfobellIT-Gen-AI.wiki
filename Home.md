@@ -55,5 +55,7 @@ A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped dat
 5. https://dl.acm.org/doi/10.1145/3629527.3652273 
 (https://github.com/Infobellit-Solutions-Pvt-Ltd/EchoSwift)
 
+## RAG database update with evolution of time.
+
 ## Challenges & Roadmap
-* Loger 
+* Faster models with longer context.
