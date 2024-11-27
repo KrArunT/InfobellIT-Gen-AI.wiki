@@ -1,4 +1,4 @@
-Welcome to the InfobellIT-Gen-AI wiki master page.!
+Welcome to the InfobellIT-Gen-AI wiki master page!
 ## Scalable LLM deployment on On-Prem/Cloud Servers and Clusters.
 ## LLM Model Inference & Inference Server optimizations
 ## LLM Model Training 
