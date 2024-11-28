@@ -46,13 +46,14 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped data)
 
 ## Publications
-* Blue Book Series on LLama2 Deployment and Benchmarking on 
-1. OpenShift
-2. Nutanix
-3. Vmware
-4. Suse/Rancher
-5. https://dl.acm.org/doi/10.1145/3629527.3652273 
-(https://github.com/Infobellit-Solutions-Pvt-Ltd/EchoSwift)
+* [Blue Book Series](https://www.infobellit.com/BlueBookSeries/BlueBook.html) on LLama2 Deployment and Benchmarking on 
+1. [OpenShift](https://www.infobellit.com/BlueBookSeries/IBPE-OPENSHIFT-1015.html)
+2. [Nutanix](https://www.infobellit.com/BlueBookSeries/IBPE-NUTANIX-1014.html)
+3. [Vmware](https://www.infobellit.com/BlueBookSeries/IBPE-VMWARE-1017.html)
+4. [Suse/Rancher]()
+5. [NVIDIA NIM](https://www.infobellit.com/BlueBookSeries/IBPE-NVIDIANIMS-1016.html)
+6. [Paper](https://dl.acm.org/doi/10.1145/3629527.3652273) 
+7. [EcoSwift](https://github.com/Infobellit-Solutions-Pvt-Ltd/EchoSwift)
 
 ## RAG database update with evolution of time.
 
