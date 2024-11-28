@@ -15,6 +15,7 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 * RLHF/PPO (TRL/Torchrun)
 * [TorchTune](https://github.com/pytorch/torchtune?tab=readme-ov-file)
 * [Unsloth](https://github.com/unslothai/unsloth)
+* [TorchTune Tutorial](https://gautam75.medium.com/torchtune-fine-tuning-made-easy-651ea805e188)
 
 ## Datasets
 ## RAG
