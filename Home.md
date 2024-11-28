@@ -53,6 +53,7 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * Model Quantization
 * Model Pruning
 * Knowledge Distillation
+* Model Performance Optimizations
 
 ## Audio Projects
 * Chatbot for diastheria patients.
