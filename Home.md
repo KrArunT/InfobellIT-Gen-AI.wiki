@@ -1,15 +1,15 @@
-Welcome to the [InfobellIT](https://infobellit.com/) -Gen-AI wiki master!
+Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 
 ## Scalable LLM deployment on On-Prem/Cloud Servers and Clusters.
 * OpenSift/Nutanix/Vmware/SUSE/Rancher/Vanilla Kubernetes 
 * LLama2/LLama3/LLama3.1/LLama3.2 many others and variants.
 
 ## LLM Model Inference & Inference Server optimizations.
-* TGI
-* vLLM
-* OLLAMA
-* llamaCpp 
-* LMDeploy
+* [TGI]()
+* [vLLM]()
+* [ollama]()
+* [LLama.cpp]() 
+* [LMDeploy]()
 
 ## LLM Model Training/Fine-Tuning
 * RLHF/PPO (TRL/Torchrun)
@@ -34,7 +34,13 @@ Welcome to the [InfobellIT](https://infobellit.com/) -Gen-AI wiki master!
 * GPT-J
 
 ## AIOPs/MLOPs/LLMOPs
+* MLFlow
+* KubeFlow 
+
 ## Model Engineering
+* Model Quantization
+* Model Pruning
+* Knowledge Distillation
 
 ## Audio Projects
 * Chatbot for diastheria patients.
