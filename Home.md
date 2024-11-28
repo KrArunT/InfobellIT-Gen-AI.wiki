@@ -27,10 +27,10 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * [RAG with Web search]
 
 ## Agentic AI and Workflows
-* Autogen (0.2/0.4)
-* OpenAI Swarm
-* LangGraph
-* Tools/Function calling
+* [AutoGen](https://microsoft.github.io/autogen/dev/)
+* [Open-AI Swarm](https://github.com/openai/swarm)
+* [LangGraph](https://www.langchain.com/langgraph)
+* [Langflow](https://www.langflow.org/)
 
 ## Copilots & AI Assistants
 ## LLM Performance Benchmarking (Echo-Swift)
