@@ -18,11 +18,18 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * [TorchTune Tutorial](https://gautam75.medium.com/torchtune-fine-tuning-made-easy-651ea805e188)
 
 ## Datasets
+* [EcoSwift Benchmarking Datasets]()
+* [Fine-Tuning Datasets]()
+
 ## RAG
+* [Augmented Generation (AG)]()
+* [Retrieval Augmented Generations (RAG)]
+
 ## Agentic AI and Workflows
 * Autogen (0.2/0.4/0.6-dev)
 * OpenAI Swarm
 * LangGraph
+* Tools/Function calling
 
 ## Copilots & AI Assistants
 ## LLM Performance Benchmarking (Echo-Swift)
