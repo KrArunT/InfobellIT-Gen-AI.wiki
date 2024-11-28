@@ -27,7 +27,7 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * [RAG with Web search]
 
 ## Agentic AI and Workflows
-* Autogen (0.2/0.4/0.6-dev)
+* Autogen (0.2/0.4)
 * OpenAI Swarm
 * LangGraph
 * Tools/Function calling
