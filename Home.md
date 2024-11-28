@@ -12,7 +12,7 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * [LMDeploy]()
 
 ## LLM Model Training/Fine-Tuning
-* RLHF/PPO (TRL/Torchrun)
+* RLHF/PPO (TRL/Torchrun) (PEFT/LORA/QLORA)
 * [TorchTune](https://github.com/pytorch/torchtune?tab=readme-ov-file)
 * [Unsloth](https://github.com/unslothai/unsloth)
 * [TorchTune Tutorial](https://gautam75.medium.com/torchtune-fine-tuning-made-easy-651ea805e188)
@@ -76,3 +76,7 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 ## Challenges & Roadmap
 * Faster models with longer context.
 * AI Based Automation of Enterprise complex workflows. 
+
+## Small Language Models
+## Vision Models
+## Multimodal modals
