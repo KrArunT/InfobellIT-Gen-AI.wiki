@@ -11,13 +11,12 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 * llamaCpp 
 * LMDeploy
 
-## LLM Model Training
+## LLM Model Training/Fine-Tuning
 * RLHF/PPO (TRL/Torchrun)
 * [TorchTune](https://github.com/pytorch/torchtune?tab=readme-ov-file)
+* [Unsloth](https://github.com/unslothai/unsloth)
 
-## LLM Model Fine-Tuning
-* unsloth
- 
+## Datasets
 ## RAG
 ## Agentic AI and Workflows
 * Autogen (0.2/0.4/0.6-dev)
