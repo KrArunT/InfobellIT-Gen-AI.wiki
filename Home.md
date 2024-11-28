@@ -17,6 +17,10 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * [Unsloth](https://github.com/unslothai/unsloth)
 * [TorchTune Tutorial](https://gautam75.medium.com/torchtune-fine-tuning-made-easy-651ea805e188)
 
+## Audio Projects
+* Chatbot for diastheria patients.
+* Audio Fine-Tuning (STT/TTS)
+
 ## Datasets
 * [EcoSwift Benchmarking Datasets]()
 * [Fine-Tuning Datasets]()
@@ -55,10 +59,6 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * Knowledge Distillation
 * Model Performance Optimizations
 
-## Audio Projects
-* Chatbot for diastheria patients.
-* Audio Fine-Tuning (STT/TTS)
-
 ## LLM Applications and Use-cases
 * [Convogene.ai](https://convogene.ai/) A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped data)
 
@@ -72,12 +72,12 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 6. [Paper](https://dl.acm.org/doi/10.1145/3629527.3652273) 
 7. [EcoSwift](https://github.com/Infobellit-Solutions-Pvt-Ltd/EchoSwift)
 
-## RAG database update with evolution of time.
-
 ## Challenges & Roadmap
 * Faster models with longer context.
 * AI Based Automation of Enterprise complex workflows. 
+* RAG database update with evolution of time.
 
-## Small Language Models
+
+## Small Language Models(SLM)
 ## Vision Models
-## Multimodal modals
+## Multi-modal Modals
