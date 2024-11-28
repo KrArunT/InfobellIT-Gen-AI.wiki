@@ -22,8 +22,9 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 * [Fine-Tuning Datasets]()
 
 ## RAG
-* [Augmented Generation (AG)]()
+* [Augmented Generation (AG)]() Context Augmentation to prompt either by zero shot , one-shot few shot or web search.
 * [Retrieval Augmented Generations (RAG)]
+* [RAG with Web search]
 
 ## Agentic AI and Workflows
 * Autogen (0.2/0.4/0.6-dev)
@@ -33,6 +34,10 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 
 ## Copilots & AI Assistants
 ## LLM Performance Benchmarking (Echo-Swift)
+## Community LLM Benchmark Tools
+* vLLM Benchmark Tools
+* TGI Benchmark
+* Ollama Benchmark metadata
 
 ## MLPerf LLM Benchmarking
 * LLama2-70B
