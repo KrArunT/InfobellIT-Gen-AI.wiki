@@ -13,7 +13,7 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 
 ## LLM Model Training
 * RLHF/PPO (TRL/Torchrun)
-* TorchTune
+* [TorchTune](https://github.com/pytorch/torchtune?tab=readme-ov-file)
 
 ## LLM Model Fine-Tuning
 * unsloth
