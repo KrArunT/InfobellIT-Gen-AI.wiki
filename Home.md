@@ -1,4 +1,4 @@
-Welcome to the InfobellIT-Gen-AI wiki master!
+Welcome to the [InfobellIT](https://infobellit.com/) -Gen-AI wiki master!
 
 ## Scalable LLM deployment on On-Prem/Cloud Servers and Clusters.
 * OpenSift/Nutanix/Vmware/SUSE/Rancher/Vanilla Kubernetes 
@@ -41,9 +41,7 @@ Welcome to the InfobellIT-Gen-AI wiki master!
 * Audio Fine-Tuning (STT/TTS)
 
 ## LLM Applications and Use-cases
-* [Convogene.ai](https://convogene.ai/)
-* [InfobellIT](https://infobellit.com/)
-A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped data)
+* [Convogene.ai](https://convogene.ai/) A universal chatbot based on RAG. Having doc-chat with (pdf and web scrapped data)
 
 ## Publications
 * [Blue Book Series](https://www.infobellit.com/BlueBookSeries/BlueBook.html) on LLama2 Deployment and Benchmarking on 
