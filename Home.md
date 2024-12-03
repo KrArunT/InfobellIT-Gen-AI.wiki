@@ -82,7 +82,7 @@ Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 ## Vision Models
 ## Multi-modal Modals
 
-##Contributing
+## Contributing
 * Fork the repository
 * Create a feature branch: git checkout -b feature/amazing-feature
 * Commit changes: git commit -m 'Add amazing feature'
