@@ -1,1 +1,0 @@
-[Ollama git](https://github.com/ollama/ollama/tree/main?tab=readme-ov-file)
