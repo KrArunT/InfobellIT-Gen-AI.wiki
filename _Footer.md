@@ -5,3 +5,4 @@
 * [Infobell-It Blue-Book Series NVIDIA NIMS](https://www.infobellit.com/BlueBookSeries/IBPE-NVIDIANIMS-1016.html)
 * [Torch Tune](https://github.com/pytorch/torchtune?tab=readme-ov-file)
 * [Qwen Docs](https://qwen.readthedocs.io/en/latest/)
+* [LLama-Stack-App](https://github.com/meta-llama/llama-stack-apps)
