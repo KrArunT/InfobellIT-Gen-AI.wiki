@@ -1,0 +1,1 @@
+[Qwen-2.5](https://qwenlm.github.io/blog/qwen2.5/)
