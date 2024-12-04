@@ -1,5 +1,5 @@
 [Env Setup](https://pytorch.org/torchtune/main/install.html#pre-requisites)
-# Install stable version of PyTorch libraries using pip
+### Install stable version of PyTorch libraries using pip
 ```sh
 pip install torch torchvision torchao
 
