@@ -6,3 +6,4 @@
 * [Torch Tune](https://github.com/pytorch/torchtune?tab=readme-ov-file)
 * [Qwen Docs](https://qwen.readthedocs.io/en/latest/)
 * [LLama-Stack-App](https://github.com/meta-llama/llama-stack-apps)
+* [Web-Scrap](https://github.com/unclecode/crawl4ai)
