@@ -7,3 +7,4 @@
 * [Qwen Docs](https://qwen.readthedocs.io/en/latest/)
 * [LLama-Stack-App](https://github.com/meta-llama/llama-stack-apps)
 * [Web-Scrap](https://github.com/unclecode/crawl4ai)
+* [Read The Docs](https://about.readthedocs.com/?utm_source=qwen&utm_content=search)
