@@ -6,6 +6,7 @@
 * [AutoGen Core](https://microsoft.github.io/autogen/dev/)
 * [Autogen Git](https://github.com/microsoft/autogen)
 * [Crew-AI]()
+* [Qwen-Agents](https://qwen.readthedocs.io/en/latest/framework/qwen_agent.html)
 
 
 ## Papers 
