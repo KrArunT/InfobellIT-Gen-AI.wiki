@@ -1,2 +1,6 @@
 * [Qwen-2.5](https://qwenlm.github.io/blog/qwen2.5/)
 * [Qwen-Agents](https://github.com/QwenLM/Qwen-Agent)
+* [Knowledge Distillation](https://developer.nvidia.com/blog/how-to-prune-and-distill-llama-3-1-8b-to-an-nvidia-llama-3-1-minitron-4b-model/)
+* [Iterative-Knowledge-Distillation](https://github.com/yinglyu/Iterative-Knowledge-Distillation)
+* [combining-pruning-and-knowledge-distillation](https://medium.com/@mukulranjan/combining-pruning-and-knowledge-distillation-1b5b7407c8c8)
+* [SIKeD: Self-guided Iterative Knowledge Distillation for mathematical reasoning](https://arxiv.org/pdf/2410.18574)
