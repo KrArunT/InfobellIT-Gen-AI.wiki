@@ -4,3 +4,5 @@
 * [Iterative-Knowledge-Distillation](https://github.com/yinglyu/Iterative-Knowledge-Distillation)
 * [combining-pruning-and-knowledge-distillation](https://medium.com/@mukulranjan/combining-pruning-and-knowledge-distillation-1b5b7407c8c8)
 * [SIKeD: Self-guided Iterative Knowledge Distillation for mathematical reasoning](https://arxiv.org/pdf/2410.18574)
+* [Llama3-2 Data-Camp](https://www.datacamp.com/blog/llama-3-2)
+* [QAT LLama3-1b](https://huggingface.co/zackli4ai/llama3.2-1b-train-aware-quantization)
