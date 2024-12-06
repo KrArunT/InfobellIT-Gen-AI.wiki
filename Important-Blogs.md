@@ -6,3 +6,6 @@
 * [SIKeD: Self-guided Iterative Knowledge Distillation for mathematical reasoning](https://arxiv.org/pdf/2410.18574)
 * [Llama3-2 Data-Camp](https://www.datacamp.com/blog/llama-3-2)
 * [QAT LLama3-1b](https://huggingface.co/zackli4ai/llama3.2-1b-train-aware-quantization)
+* [Compact Language Models via Pruning and Knowledge Distillation
+](https://arxiv.org/abs/2407.14679)
+* [LLM Pruner](https://github.com/horseee/LLM-Pruner?tab=readme-ov-file)
