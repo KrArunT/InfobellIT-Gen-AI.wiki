@@ -12,3 +12,5 @@ The flow for building FPGAs will be as follows:
 
 ## Important Links:
 * [1](https://www.allaboutcircuits.com/technical-articles/fpga-tutorial-step-1-the-development-environment-and-hello-world/)
+* [AMD Versal](https://raiderchip.ai/technology/hardware-ai-accelerators)
+* [Raiderchip.ai News](https://www.design-reuse.com/news/56854/raiderchip-meta-llama-3-2-llm-hw-acceleration-low-cost-fpga.html)
