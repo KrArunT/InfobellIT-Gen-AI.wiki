@@ -3,10 +3,10 @@
 
 The flow for building FPGAs will be as follows:
 
-Write Your VHDL or Verilog
-Simulate Your Design (optional, but recommended)
-Synthesize Your Design (create Bitstream)
-Program the Bitstream to Your Board
+* Write Your VHDL or Verilog
+* Simulate Your Design (optional, but recommended)
+* Synthesize Your Design (create Bitstream)
+* Program the Bitstream to Your Board
 
 [Source](https://nandland.com/download-and-install-the-fpga-tools-and-drivers/)
 
