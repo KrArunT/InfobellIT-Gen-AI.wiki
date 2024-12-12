@@ -1,2 +1,2 @@
-[NVIDIA deep-learning-performance-training-inference](https://developer.nvidia.com/deep-learning-performance-training-inference)
-[NVIDIA Benchmark Details](https://www.nvidia.com/en-in/data-center/resources/mlperf-benchmarks/?deeplink=cuda-x-tabs--3)
+* [NVIDIA deep-learning-performance-training-inference](https://developer.nvidia.com/deep-learning-performance-training-inference)
+* [NVIDIA Benchmark Details](https://www.nvidia.com/en-in/data-center/resources/mlperf-benchmarks/?deeplink=cuda-x-tabs--3)
