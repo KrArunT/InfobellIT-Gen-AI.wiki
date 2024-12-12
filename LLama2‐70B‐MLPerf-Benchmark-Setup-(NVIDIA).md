@@ -101,13 +101,10 @@ Adding current system for running inference workloads:
 ```sh
 python3 -m scripts.custom_systems.add_custom_system 
 ```
-**When asked for custom_id , put small 'y' (YES) and add a name like DGXH100_INTEL/DGX_H100_AMD.**
-
-After entering a system ID, the script will generate (or append to, if already existing) a file at `code/common/systems/custom_list.py` 
-
-If this is your first time running NVIDIA's MLPerf Inference for this system, enter ‘y’ at the prompt. This will generate config files for every single benchmark, located at configs/[benchmark]/[scenario]/custom.py 
-
-Edit the hyperparameters specific to model(eg:RNNT), scenario(eg:Offline) and system name(eg: class DGXH100_INTEL) in `configs/<model>/<scenario>/custom.py` to get best performance. 
+1. When asked for custom_id , put small 'y' (YES) and add a name like DGXH100_INTEL/DGX_H100_AMD.
+2. After entering a system ID, the script will generate (or append to, if already existing) a file at `code/common/systems/custom_list.py` 
+3. If this is your first time running NVIDIA's MLPerf Inference for this system, enter ‘y’ at the prompt. This will generate config files for every single benchmark, located at configs/[benchmark]/[scenario]/custom.py 
+4. Edit the hyperparameters specific to model(eg:RNNT), scenario(eg:Offline) and system name(eg: class DGXH100_INTEL) in `configs/<model>/<scenario>/custom.py` to get best performance. 
 
 ## Convert the model into quantized one: 
 Build all MLPerf dependencies inside container
