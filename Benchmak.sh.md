@@ -1,3 +1,5 @@
+### First Run
+
 ```bash
 git clone https://github.com/mlcommons/inference_results_v4.1.git
 cd inference_results_v4.1/closed/NVIDIA
@@ -38,7 +40,7 @@ make generate_engines RUN_ARGS="--benchmarks=llama2-70b --scenarios=Offline --co
 make run_harness RUN_ARGS="--benchmarks=llama2-70b --scenarios=Offline --config_ver=high_accuracy"
 ```
 
-### Post setup of docker container
+### Post setup re-run of docker container if required. 
 ```sh
 export MLPERF_SCRATCH_PATH=/home
 cd /work
@@ -61,7 +63,12 @@ python3 /work/build/TRTLLM/examples/quantization/quantize.py \
 make generate_engines RUN_ARGS="--benchmarks=llama2-70b --scenarios=Offline --config_ver=high_accuracy" 
 make run_harness RUN_ARGS="--benchmarks=llama2-70b --scenarios=Offline --config_ver=high_accuracy"
 ```
-### Rerun
+### Rerun inside conctainer
+* For existing container `container_id.`
+`docker exec -it 4a4abec8eb35 /bin/bash`
+* To run with docker image `image_id/name.`
+`docker exec -it d8ea788c759e  /bin/bash`
+
 ```sh
 cd /work
 python3 /work/build/TRTLLM/examples/quantization/quantize.py \
