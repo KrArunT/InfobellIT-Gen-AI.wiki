@@ -1,4 +1,5 @@
 ### First Run
+* Edit `SystemName` with the name of system for your convenience. 
 
 ```bash
 git clone https://github.com/mlcommons/inference_results_v4.1.git
@@ -23,7 +24,7 @@ cd /work
 make clean
 make link_dirs  
 make preprocess_data BENCHMARKS="llama2-70b" 
-python3 -m scripts.custom_systems.add_custom_system Turin_H100_AMD -y 
+python3 -m scripts.custom_systems.add_custom_system SystemName -y 
 make build 
 python3 /work/build/TRTLLM/examples/quantization/quantize.py \
     --dtype float16 \
@@ -47,7 +48,7 @@ cd /work
 make clean
 make link_dirs  
 make preprocess_data BENCHMARKS="llama2-70b" 
-python3 -m scripts.custom_systems.add_custom_system Turin_H100_AMD -y 
+python3 -m scripts.custom_systems.add_custom_system SystemName -y 
 make build 
 python3 /work/build/TRTLLM/examples/quantization/quantize.py \
     --dtype float16 \
