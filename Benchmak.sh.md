@@ -28,7 +28,7 @@ python3 /work/build/TRTLLM/examples/quantization/quantize.py \
     --qformat fp8 \
     --kv_cache_dtype fp8 \
     --output_dir=/work/build/models/Llama2/fp8-quantized-ammo/llama2-70b-chat-hf-tp1pp1-fp8 \
-    --model_dir= /home/models/Llama2/Llama2-70b-chat-hf/  \
+    --model_dir=/work/build/models/Llama2/Llama2-70b-chat-hf/  \
     --calib_size 1024  \
     --tp_size 1 \
     --calib_dataset /work/build/preprocessed_data/open_orca/mlperf_llama2_openorca_calibration_1k/  
@@ -52,7 +52,7 @@ python3 /work/build/TRTLLM/examples/quantization/quantize.py \
     --qformat fp8 \
     --kv_cache_dtype fp8 \
     --output_dir=/work/build/models/Llama2/fp8-quantized-ammo/llama2-70b-chat-hf-tp1pp1-fp8 \
-    --model_dir= /home/models/Llama2/Llama2-70b-chat-hf/  \
+    --model_dir=/work/build/models/Llama2/Llama2-70b-chat-hf/  \
     --calib_size 1024  \
     --tp_size 1 \
     --calib_dataset /work/build/preprocessed_data/open_orca/mlperf_llama2_openorca_calibration_1k/  
