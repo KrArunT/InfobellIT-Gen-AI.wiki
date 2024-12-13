@@ -7,7 +7,7 @@ Clone MLPerf repo:
 git clone https://github.com/mlcommons/inference_results_v4.1.git
 ```
 ```sh
-cd inference_results_v4.0/closed/NVIDIA 
+cd inference_results_v4.1/closed/NVIDIA 
 ```
 
 Directory to store all inference trained models and data
