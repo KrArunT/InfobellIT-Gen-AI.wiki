@@ -1,0 +1,1 @@
+[ollama faq](https://github.com/ollama/ollama/blob/main/docs/faq.md#how-does-ollama-handle-concurrent-requests)
