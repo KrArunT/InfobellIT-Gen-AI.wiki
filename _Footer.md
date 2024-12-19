@@ -8,3 +8,4 @@
 * [LLama-Stack-App](https://github.com/meta-llama/llama-stack-apps)
 * [Web-Scrap](https://github.com/unclecode/crawl4ai)
 * [Read The Docs](https://about.readthedocs.com/?utm_source=qwen&utm_content=search)
+* [mlperf-llama2-70b](https://mlperf.pw/2024/03/mlperf-llama2-70b/index.html)
