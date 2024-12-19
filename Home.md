@@ -1,5 +1,8 @@
 Welcome to the [InfobellIT](https://infobellit.com/) Gen-AI wiki master!
 
+## Projects
+[Infobell-IT Gen-AI](https://github.com/KrArunT/InfobellIT-Gen-AI)
+
 ## Scalable LLM deployment on On-Prem/Cloud Servers and Clusters.
 * OpenSift/Nutanix/Vmware/SUSE/Rancher/Vanilla Kubernetes 
 * LLama2/LLama3/LLama3.1/LLama3.2 many others and variants.
