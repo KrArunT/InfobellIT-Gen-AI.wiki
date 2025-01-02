@@ -2,3 +2,4 @@
 * [Ollama on Kubernetes: ChatGPT for free!](https://www.youtube.com/watch?v=QebLDdv13yg)
 * [GPUs in Kubernetes for AI Workloads](https://www.youtube.com/watch?v=zuRKdveFuZ4)
 * [HAMi](https://www.youtube.com/watch?v=owoaSb4nZwg)
+* [Accelerators(FPGA/GPU) Chaining to Efficiently Handle Large AI/ML Workloads in K8s](https://www.youtube.com/watch?v=aDVPTQ7idhM)
