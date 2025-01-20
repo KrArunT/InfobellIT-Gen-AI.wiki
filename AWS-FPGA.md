@@ -8,4 +8,10 @@
 
 
 ![image](https://github.com/user-attachments/assets/c73986e3-2800-4a62-8862-56cd13490f12)
-[Source](https://arxiv.org/pdf/2405.00738)
+* [Source](https://arxiv.org/pdf/2405.00738)
+
+* [FPGA (VEK280)](https://www.xilinx.com/products/boards-and-kits/vek280.html?utm_source=chatgpt.com)
+* [versal-kit-selection-guide](https://docs.amd.com/v/u/en-US/versal-kit-selection-guide)
+* VEK (Versal Evaluation Kit) -280
+* [VEK 280](https://docs.amd.com/internal/api/webapp/print/59233a5c-8e26-4d56-a154-41f2bf872d12)
+* https://docs.amd.com/r/en-US/ug1612-vek280-eval-bd/JTAG
