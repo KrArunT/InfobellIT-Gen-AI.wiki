@@ -15,3 +15,7 @@
 * VEK (Versal Evaluation Kit) -280
 * [VEK 280](https://docs.amd.com/internal/api/webapp/print/59233a5c-8e26-4d56-a154-41f2bf872d12)
 * https://docs.amd.com/r/en-US/ug1612-vek280-eval-bd/JTAG
+* https://www.xilinx.com/content/dam/xilinx/publications/product-briefs/2487300_vek280_product_brief.pdf
+
+## ViT
+* https://huggingface.co/docs/transformers/en/model_doc/vit
