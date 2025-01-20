@@ -19,3 +19,6 @@
 
 ## ViT
 * https://huggingface.co/docs/transformers/en/model_doc/vit
+
+## Llama3.2:1b
+https://huggingface.co/meta-llama/Llama-3.2-1B
