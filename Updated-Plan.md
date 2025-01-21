@@ -1,6 +1,20 @@
 # Distributed Deployment and Benchmarking
 
-## Refine and draw a mermaid diagram for the following architecture detail:
+## Steps
+Write ansible playbook:
+
+```sh
+login.sh
+deploy.sh
+start_loadgen.sh
+start_demo.sh
+```
+Install dependencies to machines/nodes.
+1. Setup password-less access
+2. Install docker in each machine (Identify docker images, Inference server)
+3. Run deployment script.
+4. Run loadgen script. 
+5. Run demo script.
 
 ### Entry-point:
 **Start.sh** (Admin Node-1) (CPU only) (Ansible)
