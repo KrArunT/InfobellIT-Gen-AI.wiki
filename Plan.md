@@ -77,3 +77,4 @@ Install dependencies to machines/nodes.
 * [Snort-ML](https://www.youtube.com/watch?v=28S2fsihAp0) (Cisco Firewall-7.6)
 * https://github.com/snort3/snort3
 * https://secure.cisco.com/secure-firewall/docs/snortml-machine-learning-based-exploit-detection
+* https://github.com/KrArunT/VIT
