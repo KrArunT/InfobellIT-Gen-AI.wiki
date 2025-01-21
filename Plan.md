@@ -1,5 +1,5 @@
 # Distributed Deployment and Benchmarking
-## Draw a mermaid diagram for following architecture detail:  
+## Refine and draw a mermaid diagram for following architecture detail:  
 Entry-point: 
 Start.sh (Admin Node-1) (CPU only) (Ansible)
  - NodeList: ["Node-1"..."Node-5"]
@@ -54,3 +54,70 @@ Start.sh (Admin Node-1) (CPU only) (Ansible)
 
 ## Misc. Info
 - Ansible Playbook
+
+graph TB
+    A[Start.sh (Admin Node-1) (CPU only) (Ansible)]
+    A1[NodeList: ["Node-1"..."Node-5"]]
+    A2[Setup password-less access to each node]
+    
+    A --> A1
+    A --> A2
+
+    B[Deployment Script.sh (Scale Replica)]
+    B1[Node-1 (CPU only)]
+    B2[Deploy Llama3.2:1b --> API Endpoint]
+    B3[Deploy ViT --> API Endpoint]
+    B4[Deploy EW --> API Endpoint]
+
+    B5[Node-2 (CPU+GPU)]
+    B6[Deploy Llama3.2:1b --> API Endpoint]
+    B7[Deploy ViT --> API Endpoint]
+    B8[Deploy EW --> API Endpoint]
+
+    B9[Node-3 (CPU+FPGA)]
+    B10[Deploy Llama3.2:1b --> API Endpoint]
+    B11[Deploy ViT --> API Endpoint]
+    B12[Deploy EW --> API Endpoint]
+
+    B --> B1 --> B2
+    B --> B3
+    B --> B4
+    B --> B5 --> B6
+    B --> B7
+    B --> B8
+    B --> B9 --> B10
+    B --> B11
+    B --> B12
+
+    C[Run Workload Gen.sh]
+    C1[Node-4 (CPU only)]
+    C2[Start EchoSwift --> Llama3.2:1b Endpoint]
+    C3[Run benchmark and discover optimal user count]
+    C4[Start ViT LoadGen --> ViT Endpoint]
+    C5[Start EW --> EW Endpoint]
+    
+    C --> C1 --> C2
+    C --> C3
+    C --> C4
+    C --> C5
+
+    D[Demo.sh (Node-1)]
+    D1[Llama2-UI]
+    D2[Chat-UI]
+    D3[Metrics: Latency, Throughput, TTFT]
+    
+    D4[VIT-UI]
+    D5[Classification-UI]
+    D6[Metrics: Latency, Throughput(Samples/Second)]
+
+    D7[EW-UI (TBD)]
+    D8[Run benchmark and discover optimal user count]
+    D9[Scale number of replicas for expected QPS/Throughput]
+    
+    D --> D1 --> D2
+    D --> D3
+    D --> D4 --> D5
+    D --> D6
+    D --> D7
+    D --> D8
+    D --> D9
