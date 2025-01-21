@@ -74,7 +74,7 @@ Install dependencies to machines/nodes.
 - Ansible Playbook
 
 ## EW
-* [Snort-ML](https://www.youtube.com/watch?v=28S2fsihAp0) (Cisco Firewall-7.6)
+* [Cisco Secure Firewall - 7.6](https://www.youtube.com/watch?v=28S2fsihAp0) (Cisco Firewall-7.6)
 * https://github.com/snort3/snort3
-* https://secure.cisco.com/secure-firewall/docs/snortml-machine-learning-based-exploit-detection
+* [snortml-machine-learning-based-exploit-detection](https://secure.cisco.com/secure-firewall/docs/snortml-machine-learning-based-exploit-detection)
 * https://github.com/KrArunT/VIT
