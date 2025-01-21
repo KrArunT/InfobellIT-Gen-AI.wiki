@@ -78,3 +78,15 @@ Install dependencies to machines/nodes.
 * https://github.com/snort3/snort3
 * [snortml-machine-learning-based-exploit-detection](https://secure.cisco.com/secure-firewall/docs/snortml-machine-learning-based-exploit-detection)
 * https://github.com/KrArunT/VIT
+
+
+* HW Timeline
+* ViT workload
+* Deployment
+* LLM benchmarking
+* 
+* Which profilers. (Power) (AMD power profilers)
+Do we need to build benchmark for VIT or They are provide
+Who is providing is E
+
+
