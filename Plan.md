@@ -80,13 +80,12 @@ Install dependencies to machines/nodes.
 * https://github.com/KrArunT/VIT
 
 
-* HW Timeline
-* ViT workload
+* HW Creds
+* Who will setup Cisco Firewall, Firewall workload generator.
+* VIT Model ID 
+* VIT Workload for Benchmarking (Dataset and Tool if any) or we need to build one
 * Deployment
 * LLM benchmarking
-* 
 * Which profilers. (Power) (AMD power profilers)
-Do we need to build benchmark for VIT or They are provide
-Who is providing is E
-
+* FPGA contact
 
