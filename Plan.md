@@ -89,3 +89,8 @@ Install dependencies to machines/nodes.
 * Which profilers. (Power) (AMD power profilers)
 * FPGA contact
 
+## Latest
+- https://blog.snort.org/2024/03/talos-launching-new-machine-learning.html
+- https://github.com/amd-arun
+- https://huggingface.co/docs/transformers/model_doc/vit#transformers.ViTModel
+
