@@ -94,3 +94,6 @@ Install dependencies to machines/nodes.
 - https://github.com/amd-arun
 - https://huggingface.co/docs/transformers/model_doc/vit#transformers.ViTModel
 
+## Power Profile
+- turbo stats and PCM tools
+
