@@ -93,6 +93,7 @@ Install dependencies to machines/nodes.
 - https://blog.snort.org/2024/03/talos-launching-new-machine-learning.html
 - https://github.com/amd-arun
 - https://huggingface.co/docs/transformers/model_doc/vit#transformers.ViTModel
+- https://huggingface.co/google/vit-base-patch16-224
 
 ## Power Profile
 - turbo stats and PCM tools
