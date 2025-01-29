@@ -14,3 +14,11 @@ Replace localhost with actual IP.
 
 sudo apt update
 sudo apt install mosquitto mosquitto-clients
+
+sudo ufw allow 1883 8501
+
+
+/etc/mosquitto/mosquitto.conf):
+bind_address 0.0.0.0
+
+https://hub.docker.com/_/eclipse-mosquitto
