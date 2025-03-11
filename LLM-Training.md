@@ -1,2 +1,2 @@
-[LLM Distributed Training](https://huggingface.co/spaces/nanotron/ultrascale-playbook?section=high_level_overview)
-[blogpost-fineweb-v1](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
+* [LLM Distributed Training](https://huggingface.co/spaces/nanotron/ultrascale-playbook?section=high_level_overview)
+* [blogpost-fineweb-v1](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
